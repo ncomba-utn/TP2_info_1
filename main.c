@@ -3,7 +3,7 @@
 	\brief   El archivo contiene en la funcion "main" una simulacion de un cajero automatico
 	\author  COMBA, Nicolás - (ncomba@frba.utn.edu.ar)
 	\date    2025.05.19}
-  \version 1.0.0
+  \version 3.14.15
 */
 
 //--------------
