@@ -32,7 +32,8 @@ int main(void){
     if(seleccion){
       printf("Ingrese un monto a retirar: ");
       scanf("%f", &monto);
-      if(monto > 0){
+      if(monto > 0){ // Todo esto se podria hacer con 2 loops, pero como todavia no se introdujo el
+		             // contenido de "vectores" preferi hacerlo de esta manera
         cantidad = 0;
         solicitado = monto;
         entregado = 0;
